@@ -1,0 +1,16 @@
+# Служебные папки и файлы Visual Studio (не нужны в репозитории)
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+*.tlog
+*.idb
+*.ipch
